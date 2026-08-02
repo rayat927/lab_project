@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+  <FileVersion major="1" minor="6" />
+  <Project>
+    <Option title="PayrollManagementSystem" />
+    <Option pch_mode="2" />
+    <Option compiler="gcc" />
+    <Build>
+      <Target title="Debug">
+        <Option output="bin/Debug/PayrollManagementSystem" prefix_auto="1" extension_auto="1" />
+        <Option object_output="obj/Debug/" />
+        <Option type="0" />
+        <Option compiler="gcc" />
+        <Compiler>
+          <Add option="-Wall" />
+          <Add option="-Wextra" />
+          <Add option="-std=c11" />
+          <Add option="-g" />
+        </Compiler>
+        <Linker>
+          <Add option="-mwindows" />
+          <Add library="comctl32" />
+          <Add library="comdlg32" />
+          <Add library="gdi32" />
+        </Linker>
+      </Target>
+      <Target title="Release">
+        <Option output="bin/Release/PayrollManagementSystem" prefix_auto="1" extension_auto="1" />
+        <Option object_output="obj/Release/" />
+        <Option type="0" />
+        <Option compiler="gcc" />
+        <Compiler>
+          <Add option="-Wall" />
+          <Add option="-Wextra" />
+          <Add option="-std=c11" />
+          <Add option="-O2" />
+        </Compiler>
+        <Linker>
+          <Add option="-s" />
+          <Add option="-mwindows" />
+          <Add library="comctl32" />
+          <Add library="comdlg32" />
+          <Add library="gdi32" />
+        </Linker>
+      </Target>
+    </Build>
+    <Compiler>
+      <Add option="-D_WIN32_WINNT=0x0601" />
+    </Compiler>
+    <Unit filename="PayrollManagementSystem.c">
+      <Option compilerVar="CC" />
+    </Unit>
+    <Unit filename="PayrollManagementSystem.rc">
+      <Option compilerVar="WINDRES" />
+    </Unit>
+    <Unit filename="payroll.c">
+      <Option compilerVar="CC" />
+    </Unit>
+    <Unit filename="payroll.h" />
+    <Unit filename="resource.h" />
+    <Unit filename="PayrollManagementSystem.exe.manifest" />
+    <Extensions />
+  </Project>
+</CodeBlocks_project_file>

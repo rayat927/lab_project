@@ -1,0 +1,13 @@
+PAYROLL RECORD MANAGEMENT SYSTEM - QUICK START
+
+1. Extract this project folder on a Windows computer.
+2. Install Code::Blocks with MinGW included.
+3. Open PayrollManagementSystem.cbp in Code::Blocks.
+4. Select the Debug or Release build target.
+5. Press F9 (Build and Run).
+
+No third-party GUI toolkit is required. The application uses the native
+Windows Win32 API and standard MinGW libraries.
+
+Read README.md for the complete build and application tutorial.
+Read Payroll_Project_Report.docx for the design and implementation report.

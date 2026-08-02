@@ -1,0 +1,31 @@
+#ifndef RESOURCE_H
+#define RESOURCE_H
+
+#define ID_FILE_LOAD       1001
+#define ID_FILE_SAVE       1002
+#define ID_FILE_SAVE_AS    1003
+#define ID_FILE_EXIT       1004
+#define ID_RECORD_ADD      1101
+#define ID_RECORD_UPDATE   1102
+#define ID_RECORD_DELETE   1103
+#define ID_RECORD_CLEAR    1104
+#define ID_HELP_ABOUT      1201
+
+#define IDC_EDIT_ID        2001
+#define IDC_EDIT_NAME      2002
+#define IDC_EDIT_POSITION  2003
+#define IDC_EDIT_SALARY    2004
+#define IDC_EDIT_HOURS     2005
+#define IDC_BUTTON_ADD     2010
+#define IDC_BUTTON_UPDATE  2011
+#define IDC_BUTTON_DELETE  2012
+#define IDC_BUTTON_CLEAR   2013
+#define IDC_EDIT_SEARCH    2020
+#define IDC_BUTTON_SEARCH  2021
+#define IDC_BUTTON_SHOWALL 2022
+#define IDC_LIST_RECORDS   2030
+#define IDC_BUTTON_SAVE    2040
+#define IDC_BUTTON_LOAD    2041
+#define IDC_STATUS_BAR     2050
+
+#endif
